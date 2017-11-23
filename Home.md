@@ -13,16 +13,15 @@ Mandarin and Cantonese lessons sections should be focused around getting a perso
     - [Chinese Input Methods](#chinese-input-methods)
     - [Mandarin Resources](#mandarin-resources)
     - [Cantonese Resources](#cantonese-resources)
+    - [Learning Tools](#learning-tools)
     - [Dictionaries](#dictionaries)
     - [Reading](#reading)
     - [Media](#media)
-    - [Manhua/Donghua](#manhua/donghua)
+    - [Manhua/Donghua](#manhua-and-donghua)
     - [Audio](#audio)
-    - [Learning Tools](#learning-tools)
     - [Other Chinese Languages](#other-chinese-languages)
     - [Miscellaneous](#miscellaneous)
     - [Classical Chinese](#classical-chinese)
-    - [Unorganized](#unorganized)
 
 ### Key
 
@@ -114,6 +113,35 @@ There are three ways that Cantonese is romanized. You’ll likely have to get us
 - [High School Class Youtube Recordings](https://www.youtube.com/channel/UCqDaS_9aDl_N7ipFlSQ6LTw/playlists?shelf_id=0&view=1&sort=dd)
 - [Free Hong Kong Cantonese Grammar](http://www.freehongkong.net/learn-cantonese-grammar-conjunction-and-sentence-connector/) - Romanization system is non-standard
 
+## Learning Tools
+
+### Software
+- [Anki](http://ankisrs.net/) [Memorization][[SRS](http://www.omniglot.com/language/srs.php)] - Flashcard memorization program. Recommend using anki as a revision tool and [build your own decks](https://eastasiastudent.net/study/anki-structure/), but if you really want to can find [pre-built decks](https://ankiweb.net/shared/decks/) to learn vocabulary. Also see [this](http://www.isimplylovelanguages.com/serial-how-to-use-anki-effectively/).
+- [Zhtoolkit](http://www.zhtoolkit.com/apps/chinese_word_extractor/) [Text Analysis] - Breakdowns a text into its constituent words with definitions with CC-EDICT. Can custom set dictionary and also filter out learnt words.
+- [Pomodoro] Technique](http://pomodorotechnique.com/get-started/#how) - Help stay focused
+- [JNovelFormter](https://sourceforge.net/projects/jnovelformatter/) - Quickly converts .txt files to be easily viewed as an HTML document. Useful in conjunction with popup dictionaries and the popup-dictionary-to-Anki function
+
+### Browser Plugins
+- Browser Popup Dictionaries - Several listed in next section
+- Simplified↔Traditional Conversion [[Chrome](https://chrome.google.com/webstore/detail/njstar-chinese-website-co/oljejbejachaajllbbjiamdkhipbbppk?hl=en)][[Firefox](https://addons.mozilla.org/en-us/firefox/addon/meihua-chinese-converter/)] - Firefox not yet compatible 
+- [Real Time Anki Import](https://ankiweb.net/shared/info/2512410601) - To automate anki entry
+
+### Websites
+- [Rabbit](https://www.rabb.it/) - Screen sharing. Optional account login and friending. Works for Karaoke too!
+- Wikipedia - Great for translating technical jargon or just generally specific words. Find the article, then click on the chinese version of that article.
+- [Baidu translate](http://fanyi.baidu.com/#zh/yue/) [MTL] Machine translator. Has Mandarin, Cantonese, and Classical.
+- [Google Translate](http://traslate.google.com/) [MTL] Great for handwriting recognition. Click on the 拼 -> handwriting
+
+### Other
+- [Jyutping Converter](https://www.chineseconverter.com/cantonesetools/en/cantonese-to-jyutping)
+- [Horizontal Hanzi](http://horizontalhanzi.com/) - For disambiguating similar-looking characters
+- [Memrise](https://www.memrise.com/) [SRS] - Teaches through exercise. Pay option.
+- [Skritter](http://skritter.com/) A pay-for service that combines responsive feedback with SRS learning. Writing and vocabulary. Review of skritter.
+- [Chinese Tutor Flashcards](http://www.fastchinese.org/flashcards) - A site that works like flashcards to help memorize the Pinyin for Chinese words/phrases.
+- [Pin1yin1](http://pin1yin1.com/) - Converts characters to pinyin with diacritics (tone markers) or zhuyin to a text
+- [Text analyser](https://www.chinesetextanalyser.com/) - Pay for program
+
+
 ## Dictionaries
 
 Because of disconnect between phonetic reading and graphic representation of hanzi, knowing how to seperate character into its radical and phonetic component in addition to learning characters by their strokes. Not only number of strokes but order of strokes is especially useful for getting handwriting recognition to work for you.
@@ -152,65 +180,160 @@ Recommend getting a Cantofish over (even for Mandarin), especially if you plan o
 
 ## Reading
 ### General
-- Children Stories: http://storyfree.com/
-- Chinese Book Club on Reddit: https://www.reddit.com/r/chinesebookclub/
-- Tsoi Dug’s bilingual site - Essays, poetry, articles on culture, etc. in both English and Chinese. 
-- 每天為你讀一首詩 A blog featuring daily posts on modern Chinese poetry
-- Chinese Stories - Graded Reading. 
-- Chinese Stories Platform - Graded reading
-- Just Learn Chinese - Graded reading
-- Du Chinese - Phone app. Graded reading with mouse over translations and transliterations
+- [Children Stories](http://storyfree.com/)
+- [Chinese Book Club on Reddit](https://www.reddit.com/r/chinesebookclub/)
+- [Tsoi Dug’s bilingual site](http://www.tsoidug.org/) - Essays, poetry, articles on culture, etc. in both English and Chinese. 
+- [每天為你讀一首詩](http://cendalirit.blogspot.hk/) - A blog featuring daily posts on modern Chinese poetry
+- [Chinese Stories](http://www.chinese-stories.com/) - Graded Reading. 
+- [Chinese Stories Platform](http://web.archive.org/web/20130709010055/http://www.chinesestoriesplatform.com/) - Graded reading
+- [Just Learn Chinese](http://justlearnchinese.com/mini-novels/) - Graded reading
+- [Du Chinese](https://www.duchinese.net/) - Phone app. Graded reading with mouse over translations and transliterations
+- [Decipher](http://www.decipherchinese.com/) - Phone app with paid service. Daily graded articles.
+
+##### Unevaluated
 - http://www-personal.umich.edu/~dporter/sampler/sampler.html `Figure out if this has classical Chinese or not`
 
 ### Newspaper
-- Newspaper tailored to learners http://www.thechairmansbao.com/
-- [Mandarin Weekly](http://mandarinweekly.com/) - A weekly newsletter containing Mandarin-study stuff!
+- 9Newspaper tailored to learners](http://www.thechairmansbao.com/)
+- [Mandarin Weekly](http://mandarinweekly.com/) - A weekly newsletter containing Mandarin study stuff!
 - [New York Times in Chinese](http://cn.nytimes.com/)
-- Ming Pao Newspaper (Trad. Chinese) - http://www.mingpao.com/
-- Sing Tao Newspaper (Trad. Chinese) - http://news.singtao.ca/toronto/
+- [Ming Pao Newspaper](http://www.mingpao.com/) (Trad. Chinese) 
+- [Sing Tao Newspaper](http://news.singtao.ca/toronto/) (Trad. Chinese) 
 
 ### Entertainment
 - [Chinese Visual Novels originals](https://vndb.org/v/all?q=&fil=olang-zh&rfil=) - In case you don’t know these are basically books with pretty pictures and music in -the background. You can find some of these on Steam. For all translated to Chinese, [here](https://vndb.org/v/all?q=&fil=lang-zh&rfil=).
-- Madarin webnovels: http://www.qidian.com/ , http://www.xxsy.net/ , http://xs.cn/ , http://www.jjwxc.net/
-- Catonese webnovels: http://forum8.hkgolden.com/topics.aspx?type=SY and http://shikoto.com/
-- Fan-transcribed E-books: http://haodoo.net/
+- Mandarin webnovels
+    - [Qidian](http://www.qidian.com/)
+    - [xxsy](http://www.xxsy.net/)
+    - [xs](http://xs.cn/)
+    - [jjwxc](http://www.jjwxc.net/)
+- Cantonese webnovels
+    - [HKGolden](http://forum8.hkgolden.com/topics.aspx?type=SY)
+    - [Shikoto](http://shikoto.com/)
+- [Fan-transcribed E-books](http://haodoo.net/)
 - [Novelupdates](http://www.novelupdates.com/series-finder/?sf=1&org=495&sort=abc&order=asc) - In case you want the ~~totally legal~~ fan translations to reference. Fantasy genres [explanations](https://www.reddit.com/r/LightNovels/comments/36q51h/as_a_chinese_id_like_to_talk_about_those_chinese/) Xianxia has become kinda catch all in English.
 
 ## Media
 ### Dramas
-### Youtube Lessons
-### Other
+- [Rabbit](https://www.rabb.it/) - Screensharing site. Check out description in tools
+- [MyDramalist](http://mydramalist.com/) - Drama information and watchlist site 
+- [Croton's](https://www.youtube.com/channel/UCPIRD4yr1hlAEovBCSNlAKg) Official Youtube [ZH]
+- [TVB](http://dramatvb.com/) (moved to [here](http://dramatvb.se/)?)
+- [Dnvod](http://www.dnvod.tv/) - Loads of movies with Chinese subs/dubs.
+- [Viki](http://www.viki.com/)
 
-## Manhua/Donghua
+### Youtube Lessons
+- [Mandarin Madeez](https://mandarinmadeez.com/) - YouTube videos by Fiona Tian, these are awesome!
+- [Xue Bai’s Youtube Series](https://www.youtube.com/channel/UCpuAQiIlxFe0FlR2gXXLUKA/videos?flow=list&view=0&sort=da)
+- [Mandarin is Awesome](https://www.youtube.com/channel/UCsl59JxjRtBSc3zdt6-Xymw) - Youtube Mandarin course
+- [Shawn's Mando Chinese](https://www.youtube.com/channel/UCpN2N1K4pWzlW5qDd0HjhDQ) - Youtube Mandarin course
+- [Growing Up With Chinese](https://www.youtube.com/playlist?list=PLRLvrbf9kpcOKZxFUpPXHgoAKIr_wHXvP&) - Youtube Mandarin course
+
+### Other
+- http://live.sk-knower.com/hk - filters twitch Hong Kong streamers
+
+## Manhua and Donghua
 ### Manhua
+- [Kuai Kuai Manhua](http://www.kuaikuaimanhua.com/) - Mandarin
+- [Lianzai](http://www.lianzai.me/) - Mandarin
+- [U17](http://www.u17.com/) - Mandarin
+- [QQ](http://ac.qq.com/) - Mandarin
 ### Donghua
+- [QQ Donghua](https://v.qq.com/)
+- [Bilibili](http://bangumi.bilibili.com/)
+- [Dai Yi Fansubs](https://www.youtube.com/channel/UC-Z7nO8GGZt_FZeG8UMC4Sw) - Donghua with english subs
 
 ## Audio
 ### General
-### Radio
-### Podcasts
+- [Sing Chinese Songs](http://singchinesesongs.com/) - Learn Chinese through song. You sing karaoke with pinyin/characters and then turn off the pinyin.
+- [Cantonese Audio Dramas: Ka Yi’s Youtube Series](https://www.youtube.com/channel/UCafN-F8I7z-8lTcXAhGgTWg)
+- [Chinese Songs Classics: Yi Ting](http://www.1ting.com/rank/pop.html)
 
-## Learning Tools
-### Software
-### Browser Plugins
-### Websites
-### Other
+### Radio
+- http://radio.bbtv.cn/
+
+### Podcasts
+- [Chinese Pod](http://chinesepod.com/)
+- Mandarin Audio Books: [RTHK’s podcast](http://podcast.rthk.hk/podcast/item_epi.php?pid=448) and [Tingbook](http://tingbook.com/)
+- Cantonese Audio Books: [RTHK’s podcasts](http://podcast.rthk.hk/podcast/item_epi.php?pid=447) (Mandarin-original) 
+- [Popup cantonese](http://popupcantonese.com/)
+
 
 ## Other Chinese Languages
+- http://english.moe.gov.tw/lp.asp?ctNode=11446&CtUnit=1351&BaseDSD=16
+- http://english.moe.gov.tw/ct.asp?xItem=14768&ctNode=11446&mp=1
+
+### Hakka
+- http://wiki.hakka.gov.tw/ hakka dictionary
+- http://web3.hakka.gov.tw/lp.asp?ctNode=2355&CtUnit=760&BaseDSD=7&mp=11&ps=
+
+### Mandarin, Cantonese, Minnan (Hokkien), and Wu Dictionary
+- http://kaifangcidian.com/
+
+### Minan
+- http://twblg.dict.edu.tw/holodict_new/default.jsp
+
+### Taishanese
+- http://www.stephen-li.com/TaishaneseVocabulary/Taishanese.html
+
+### Shanghainese
+- http://www.sinosplice.com/learn-chinese/shanghainese-soundboard
 
 ## Miscellaneous
 ### General
+- http://csulb.learningchineseonline.net/ a whole lot of resources
+- [China Simplified](http://www.chinasimplified.com/) - Useful articles about studying Mandarin and the language itself.
+- [Glossicka’s Courses](https://glossika.com/courses/) - A pay-for course. Has Cantonese, Hakka, Mandarin (Mainland/Taiwan), and Taiwanese Hokkien flavours.
+- [FluentU](http://fluentu.com/) - A site that provides short Chinese videos with subtitles with characters, pinyin and English.
+- [Three Thousand Hanzi](http://www.zein.se/patrick/3000char.html) by frequency by Patrick Hassel Zein 
+- [Ling and Lang discord](https://discord.gg/BWaZeP8) - A discord server focused around learning multiple languages
+- [Lang-8](http://www.lang-8.com/) - an exchange based around writing in a foreign language providing corrections. Good for getting grammar corrected. They recommend writing no more than a couple of paragraphs and recommend writing a translation of what you wanted to say.
+- [HelloTalk](http://hellotalk.com/), [HiNative](https://hinative.com/), [WeChat](http://www.wechat.com/en/) . For meeting and talking with Natives. Be sure to google how to make the most of a language exchange. 
+- [Onomatopoeia list](http://confusedlaowai.com/2013/07/comprehensive-onomatopoeia-list/) - Sound words in Mandarin
+- http://www.hackingchinese.com/chinese-character-variants-and-fonts-for-language-learners/
+
 ### Blogs
+- http://speakupchinese.tumblr.com/ - A tumblr blog with some useful phrases and articles.
+- https://themandarincornerblog.com
+
 ### Etymology and Calligraphy
+- [Character Etymology](http://www.chineseetymology.org/why_study.aspx) - Also links two useful apps for searching characters
+- [App for Learning Oracle Bone Script](https://itunes.apple.com/us/app/%E5%8F%A4%E6%96%87%E5%AD%97%E7%8C%9C%E7%8C%9C%E6%A8%82/id1193864419?mt=8) [iOS]
+- [A Quorra article on dictionary character sorting](https://www.quora.com/How-are-Chinese-dictionaries-organized)
+- [Calligraphy Dictionary](http://www.shufazidian.com/)
+- [Youtube channel on handwriting](https://www.youtube.com/channel/UCvPiCUjsIEaCdYiHtP4pbPg) - Goes over several examples and general advice for handwriting in Mandarin. A [fifteen-part series](https://www.youtube.com/watch?v=7s6pxhNql70) on handwriting characters but in Japanese.
+
 ### Nerdy Stuff
+- [Typesetting characters](http://hayataki-masaharu.jp/web-typography-in-japanese/) in Japanese but also applicable to Chinese
+- [Unicode FAQ on CJK Characters](http://unicode.org/faq/han_cjk.html) - On the technicalities of representing fonts
+- [Mandarin IPA I](https://www.youtube.com/watch?v=k8Hxq1YIsjE) and [Mandarin IPA II](https://www.youtube.com/watch?v=JDcRuwV2hrg)
+- [Fonts for Older Scripts](http://www.ibiblio.org/chinesehistory/contents/08fea/c02.html#Fonts)
 
 ## Classical Chinese
 ### Introduction
+- [Ctext Dictionary](http://ctext.org/dictionary.pl?if=en)
+
 ### Dictionaries
+- [Notes on Literary Chinese](http://chinesenotes.com/classical_chinese.html) by Alex Ames
+- [[PDF](https://drive.google.com/file/d/0B91IVDKbLk-YdGNHRjlObEVyUU0/view)] A New Practical Primer of Literary Chinese by Paul Rouzer
+- [Wenyan Wen: Introduction to Classical Chinese Language](http://www.jonvonkowallis.com/readers/Wenyan-Wen/index.php) by Jon von Kowalis
+- [A Concise Grammar of Classical Chinese](http://www.invisiblebooks.com/CGCC.htm) by Yakov Rabinovich, 2010.
+
 ### Texts
+- Database of texts: [Ctext](http://ctext.org/) and http://tls.uni-hd.de/home_en.lasso
+- [Wengu](http://wengu.tartarie.com/wg/wengu.php?l=intro) - One of the best resources for classical Chinese works.
+- [Wikipedia in classical](https://zh-classical.wikipedia.org/wiki/%E7%B6%AD%E5%9F%BA%E5%A4%A7%E5%85%B8:%E5%8D%B7%E9%A6%96)
+- [ChinesePoetry](http://chinese-poems.com/) - Ancient Chinese Poetry.
+- [List of Novels](http://open-lit.com/list.php)
+
 ### Other
+- [A discord focused on classical texts (not just Chinese)](https://discord.gg/BdSb4AJ)
+- [r/ClassicalChinese](https://www.reddit.com/r/classicalchinese/) - Subreddit
+- [RHTK’s Cantonese Podcast](http://podcast.rthk.hk/podcast/item_all.php?pid=702&lang=zh-CN) about 古文觀止
+- [Is Taishanese better than Cantonese for old Chinese poetry](https://www.quora.com/Is-Taishanese-better-for-reading-old-Chinese-poetry-or-Cantonese-Which-one-would-rhyme-more)
+- Kanbun, Hanmun, Chữ Nôm, Cổ văn go!
 
 ### Old Chinese
-
-## Unorganized
+[United Nations of Ancient and Endangered Languages Discord](https://discordapp.com/invite/te89K64)
+`Coming Soon™`
 
