@@ -31,7 +31,7 @@ Mandarin and Cantonese lessons sections should be focused around getting a perso
      
 ## Chinese Input Methods
 
-[Detailed Explanation of Chinese IMEs](https://github.com/Super-Panama-World/Resource-Guide/blob/master/IMEs.md)
+[Detailed Explanation of Chinese IMEs](https://github.com/Super-Panama-World/Resource-Guide/wiki/IME-(Input-Method-Editor))
 
 ### Phonetic 
 - **System Default** [ZH][简][繁]
